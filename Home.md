@@ -12,18 +12,28 @@
 * Computación paralela. Generalidades
 * Modelos de paralelismo
 * Medición de rendimiento
+* Ley de Amdahl
+* Escalabilidad
 
-### Paralelismo con arquitecturas de memoria compartida
-* CUDA. Introducción.
-* CUDA. Hilos.
-* CUDA. Jerarquía de memoria.
-* OpenMP. Genralidades.
+### Paralelismo con arquitecturas de memoria compartida - OpenMP
+* Generalidades
+* Creación de hilos
+* Sincronización
+* Anidamiento
+
+### Paralelismo con arquitecturas de memoria compartida - CUDA
+* Introducción
+* Jerarquía de Hilos
+* Jerarquía de memoria
+* Sincronización
+* Consideraciones para rendimiento
+
  
-### Paralelismo con arquitecturas de memoria distribuida
-* Clusters.
-* Paso de mensajes. Generalidades.
-* Paso de mensajes. Librería MPI.
-* Paso de mensajes. Aplicaciones. 
+### Paralelismo con arquitecturas de memoria distribuida - MPI
+* Clusters
+* Generalidades
+* Librería MPI
+* Aplicaciones 
 
 ## Bibliografía
 * Programming massively parallel processos, Kirk David, Hwu Wen-Mei. Editorial Morgan Kaufmann. 2010.
@@ -34,4 +44,4 @@
 
 * Parcial 1 30%
 * Parcial 2 30%
-* Prácticas 40
+* Prácticas 40%
