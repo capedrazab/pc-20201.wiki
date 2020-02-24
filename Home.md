@@ -7,7 +7,7 @@
 
 ## Content
 
-### Introduction
+### Introducción
 
 * Computación paralela. Generalidades
 * Modelos de paralelismo
