@@ -12,7 +12,7 @@
 * Computación paralela. Generalidades [ppt](https://github.com/capedrazab/pc-20201/blob/master/introduccion_computacion_paralela.pptx)
 * Modelos de paralelismo [pdf](https://github.com/capedrazab/pc-20201/blob/master/2-modelosParalelismo.pdf)
 * Medición de rendimiento [pdf](https://github.com/capedrazab/pc-20201/blob/master/3-AnalisisRendimiento.pdf)
-* Ley de Amdahl  [Clase 17-03-2020 video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byCEYEwNOio3O/view?usp=sharing)
+* Ley de Amdahl  Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byCEYEwNOio3O/view?usp=sharing)  [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_17032020.pdf)
 * Escalabilidad  
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
