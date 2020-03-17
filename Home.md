@@ -41,8 +41,8 @@
 * Parallel Programming. Rauber Thomas, Rnger Gudula. Editorial Springer. 2010.
 
 ##Otros
-* Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20201/blob/master/jupyter_ckernel_docker_install)
-* Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20201/blob/master/threads_posix.ipynb)
+* Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20201/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
+* Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20201/blob/master/threads_posix.ipynb)  
 
 
 ## Evaluación
