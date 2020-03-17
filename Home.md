@@ -12,7 +12,7 @@
 * Computación paralela. Generalidades
 * Modelos de paralelismo
 * Medición de rendimiento
-* Ley de Amdahl
+* Ley de Amdahl  [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byCEYEwNOio3O/view?usp=sharing)
 * Escalabilidad
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
