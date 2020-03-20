@@ -16,7 +16,7 @@
 * Escalabilidad  
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
-* Generalidades
+* Generalidades  Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj)
 * Creación de hilos
 * Sincronización
 * Anidamiento
