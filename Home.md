@@ -18,8 +18,8 @@
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
 * Generalidades  Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
 * False sharing [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_24032020.pdf)
-[video1](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
-[video2](https://drive.google.com/file/d/1_sEQxPpKUKz7aOwn_4SJ4JuokU6cazWv/view?usp=sharing)
+[video1](https://drive.google.com/file/d/1_sEQxPpKUKz7aOwn_4SJ4JuokU6cazWv/view?usp=sharing)
+[video2](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
 * Creación de hilos 
 * Sincronización
 * Anidamiento
