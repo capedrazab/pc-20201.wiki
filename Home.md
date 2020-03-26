@@ -54,7 +54,7 @@ Clase 24-03-2020
 ##Otros
 * Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20201/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
 * Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20201/blob/master/threads_posix.ipynb)  
-
+* Notebook de paralelización con OpenMP - pi [ipynb](https://github.com/capedrazab/pc-20201/blob/master/openMP.ipynb)
 ##Practicas
 
 * Practica 1 [pdf](https://github.com/capedrazab/pc-20201/blob/master/practica1.pdf)
