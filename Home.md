@@ -12,17 +12,25 @@
 * Computación paralela. Generalidades [ppt](https://github.com/capedrazab/pc-20201/blob/master/introduccion_computacion_paralela.pptx)
 * Modelos de paralelismo [pdf](https://github.com/capedrazab/pc-20201/blob/master/2-modelosParalelismo.pdf)
 * Medición de rendimiento [pdf](https://github.com/capedrazab/pc-20201/blob/master/3-AnalisisRendimiento.pdf)
-* Ley de Amdahl  Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byCEYEwNOio3O/view?usp=sharing) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_17032020.pdf)
+* Ley de Amdahl  
 * Escalabilidad  
 
+Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byCEYEwNOio3O/view?usp=sharing) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_17032020.pdf)
+
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
-* Generalidades  Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
-* False sharing [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_24032020.pdf)
-[video1](https://drive.google.com/file/d/1_sEQxPpKUKz7aOwn_4SJ4JuokU6cazWv/view?usp=sharing)
-[video2](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
+* Generalidades  
+* False sharing 
 * Creación de hilos 
 * Sincronización
 * Anidamiento
+
+Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
+
+Clase 24-03-2020 
+[video1](https://drive.google.com/file/d/1_sEQxPpKUKz7aOwn_4SJ4JuokU6cazWv/view?usp=sharing)
+[video2](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
+[pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_24032020.pdf)
+
 
 ### Paralelismo con arquitecturas de memoria compartida - CUDA
 * Introducción
