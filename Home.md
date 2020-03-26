@@ -31,6 +31,10 @@ Clase 24-03-2020
 [video2](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_24032020.pdf)
 
+Clase 26-03-2020 
+[video](https://drive.google.com/file/d/14qK_PkfPrEKjkLStkj4vK2yeYvGdZF3o/view?usp=sharing)
+[pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_26032020.pdf)
+
 
 ### Paralelismo con arquitecturas de memoria compartida - CUDA
 * Introducción
