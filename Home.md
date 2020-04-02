@@ -24,18 +24,22 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 * Sincronización
 * Anidamiento
 
-Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
+  Diapositivas [pdf](https://github.com/capedrazab/pc-20201/blob/master/5-openMP.pdf)
+  OpenMP Books [web](https://www.openmp.org/resources/openmp-books/)
 
-Clase 24-03-2020 
+
+  Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
+
+  Clase 24-03-2020 
 [video1](https://drive.google.com/file/d/1_sEQxPpKUKz7aOwn_4SJ4JuokU6cazWv/view?usp=sharing) -
 [video2](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_24032020.pdf)
 
-Clase 26-03-2020 
+  Clase 26-03-2020 
 [video](https://drive.google.com/file/d/14qK_PkfPrEKjkLStkj4vK2yeYvGdZF3o/view?usp=sharing) -
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_26032020.pdf)
 
-Clase 31-03-2020 
+  Clase 31-03-2020 
 [video](https://drive.google.com/file/d/1hd1BPwzXK0OU4vFVu2j_pNwiiH6pdJVD/view?usp=sharing) -
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_31032020.pdf)
 
