@@ -74,7 +74,7 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 ##Practicas
 
 * Practica 1 [pdf](https://github.com/capedrazab/pc-20201/blob/master/practica1.pdf)
-
+* Practica 2 [pdf](https://github.com/capedrazab/pc-20201/blob/master/practica2.pdf)
 ## Evaluación
 
 * Parcial 1 30%
