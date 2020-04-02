@@ -26,6 +26,7 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 
   Diapositivas [pdf](https://github.com/capedrazab/pc-20201/blob/master/5-openMP.pdf)
   OpenMP Books [web](https://www.openmp.org/resources/openmp-books/)
+  OpenMP Reference guides [web](https://www.openmp.org/resources/refguides/#)
 
 
   Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
