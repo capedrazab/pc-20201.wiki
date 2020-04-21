@@ -53,6 +53,10 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 * Sincronización
 * Consideraciones para rendimiento
 
+  CUDA programming guide [web](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
+
+  Clase 16-04-2020 Introducción a CUDA
+  [video](https://drive.google.com/file/d/1kYLthVCb3koFZ8pM3liO3bRAcYoDadxY/view?usp=sharing)
 
   Clase 21-04-2020 Introducción a CUDA C
 [video1](https://drive.google.com/file/d/1uprbM7DIEFA9cHgH78b6mfC1OeEETwCE/view?usp=sharing) 
