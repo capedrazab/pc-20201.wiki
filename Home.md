@@ -54,6 +54,7 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 * Consideraciones para rendimiento
 
   CUDA programming guide [web](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
+  Instalación de CUDA en Colab [web](https://github.com/capedrazab/pc-20201/blob/master/CUDA_Colab_install)
 
   Clase 16-04-2020 Introducción a CUDA
   [video](https://drive.google.com/file/d/1groDUqzRmidDaCCGFq72h2sP7aYlZE0y/view?usp=sharing)
