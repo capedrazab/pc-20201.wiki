@@ -53,7 +53,12 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 * Sincronización
 * Consideraciones para rendimiento
 
- 
+
+Clase 21-04-2020
+[video1]Introducción a CUDA C (https://drive.google.com/file/d/1uprbM7DIEFA9cHgH78b6mfC1OeEETwCE/view?usp=sharing)
+[video2]Introducción a CUDA C (https://drive.google.com/file/d/1xG52hRc0q-IvifjCT_REXtAPU8D1iOw0/view?usp=sharing)
+[pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_21042020.pdf) 
+
 ### Paralelismo con arquitecturas de memoria distribuida - MPI
 * Clusters
 * Generalidades
