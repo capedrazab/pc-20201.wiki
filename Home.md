@@ -31,18 +31,19 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
   OpenMP Reference guides [web](https://www.openmp.org/resources/refguides/#)
 
 
-  Clase 19-03-2020 [video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
+  Clase 19-03-2020 OpenMP
+[video](https://drive.google.com/open?id=1KNrtc887tsDnBBcQoy3sczqb9yttlsDj) - [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_19032020.pdf)
 
-  Clase 24-03-2020 
+  Clase 24-03-2020 OpenMP
 [video1](https://drive.google.com/file/d/1_sEQxPpKUKz7aOwn_4SJ4JuokU6cazWv/view?usp=sharing) -
 [video2](https://drive.google.com/file/d/1y2uv-RL2mq6tAp3YBIGMLR3MXysygcVm/view?usp=sharing)
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_24032020.pdf)
 
-  Clase 26-03-2020 
+  Clase 26-03-2020 OpenMP
 [video](https://drive.google.com/file/d/14qK_PkfPrEKjkLStkj4vK2yeYvGdZF3o/view?usp=sharing) -
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_26032020.pdf)
 
-  Clase 31-03-2020 
+  Clase 31-03-2020 OpenMP
 [video](https://drive.google.com/file/d/1hd1BPwzXK0OU4vFVu2j_pNwiiH6pdJVD/view?usp=sharing) -
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_31032020.pdf)
 
@@ -53,7 +54,7 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 * Sincronización
 * Consideraciones para rendimiento
 
-  CUDA programming guide [web](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
+  CUDA programming guide [web](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html) - 
   Instalación de CUDA en Colab [web](https://github.com/capedrazab/pc-20201/blob/master/CUDA_Colab_install)
 
   Clase 16-04-2020 Introducción a CUDA
@@ -63,6 +64,10 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 [video1](https://drive.google.com/file/d/1uprbM7DIEFA9cHgH78b6mfC1OeEETwCE/view?usp=sharing) 
 [video2](https://drive.google.com/file/d/1xG52hRc0q-IvifjCT_REXtAPU8D1iOw0/view?usp=sharing) 
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_21042020.pdf) 
+
+  Clase 21-04-2020 Introducción a CUDA C
+[video1](https://drive.google.com/open?id=1a46BRp0wBW7tSk5cJz_oANOZ1RwRptEw) 
+
 
 ### Paralelismo con arquitecturas de memoria distribuida - MPI
 * Clusters
