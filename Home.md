@@ -66,9 +66,9 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 [pdf](https://github.com/capedrazab/pc-20201/blob/master/PC_21042020.pdf) 
 
   Clase 28-04-2020 Introducción a CUDA C
-[video1](https://drive.google.com/open?id=1a46BRp0wBW7tSk5cJz_oANOZ1RwRptEw) 
+[video1](https://drive.google.com/file/d/1a46BRp0wBW7tSk5cJz_oANOZ1RwRptEw/view?usp=sharing) 
 
-pi CUDA [code](https://github.com/capedrazab/pc-20201/blob/master/pi.cu)
+  pi CUDA [code](https://github.com/capedrazab/pc-20201/blob/master/pi.cu)
 
 
 
