@@ -74,7 +74,8 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
   Clase 05-05-2020 CUDA C 
   [video](https://drive.google.com/file/d/1ZIsfNWkzjylJ4jwZ0RaqCvMhZpPjrNKh/view?usp=sharing)
 
-
+    CUDA occupancy calculator [xls](https://github.com/capedrazab/pc-20201/blob/master/CUDA_Occupancy_Calculator.xls)
+    CUDA pi [src](https://github.com/capedrazab/pc-20201/blob/master/pi.cu)
 
 ### Paralelismo con arquitecturas de memoria distribuida - MPI
 * Clusters
