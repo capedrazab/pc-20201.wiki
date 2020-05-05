@@ -96,6 +96,8 @@ Clase 17-03-2020 [video](https://drive.google.com/file/d/1xOE0aMZmpG_aoZWQ1a2byC
 
 * Práctica 1 [pdf](https://github.com/capedrazab/pc-20201/blob/master/practica1.pdf) 14 Abril 2020
 * Práctica 2 [pdf](https://github.com/capedrazab/pc-20201/blob/master/practica2.pdf) 21 abril 2020
+* Práctica 2 CUDA variando número de bloques e hilos 19 mayo 2020
+
 ## Evaluación
 
 * Parcial 1 30%
