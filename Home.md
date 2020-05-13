@@ -78,6 +78,8 @@
     * CUDA occupancy calculator [xls](https://github.com/capedrazab/pc-20201/blob/master/CUDA_Occupancy_Calculator.xls)
     * CUDA pi [src](https://github.com/capedrazab/pc-20201/blob/master/pi.cu)
 
+  Clase 12-05-2020 NV profiler [video](https://drive.google.com/file/d/1ARKPyHfMyQUa5ntqEOCzDt4fPmmtOKRc/view?usp=sharing)
+
 ### Paralelismo con arquitecturas de memoria distribuida - MPI
 * Clusters
 * Generalidades
