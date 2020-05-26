@@ -86,6 +86,9 @@
 * Librería MPI
 * Aplicaciones 
 
+  Clase 26-05-2020 MPI Introducción [video](https://drive.google.com/file/d/1x4B-DNbNUWXUU4yTEqWeIjC9zw_fz7Dj/view?usp=sharing)
+
+
 ## Bibliografía
 * Programming massively parallel processos, Kirk David, Hwu Wen-Mei. Editorial Morgan Kaufmann. 2010.
 * CUDA by example. Sanders Jason, Kandrot Edward. Editorial Addison Wesley. 2011.
