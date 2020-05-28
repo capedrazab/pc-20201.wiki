@@ -87,7 +87,11 @@
 * Aplicaciones 
 
   Clase 26-05-2020 MPI Introducción [video](https://drive.google.com/file/d/1x4B-DNbNUWXUU4yTEqWeIjC9zw_fz7Dj/view?usp=sharing)
-
+mpi_test [src](https://github.com/capedrazab/pc-20201/blob/master/mpi_test.c)	
+mpi_bcast [src](https://github.com/capedrazab/pc-20201/blob/master/mpi_bcast-test.c)	
+mpi_gather [src](https://github.com/capedrazab/pc-20201/blob/master/mpi_gather-test.c)	
+mpi_scatter [src](https://github.com/capedrazab/pc-20201/blob/master/mpi_scatter-test.c)	
+Diapositivas [pdf](https://github.com/capedrazab/pc-20201/blob/master/6-MPI.pdf)
 
 ## Bibliografía
 * Programming massively parallel processos, Kirk David, Hwu Wen-Mei. Editorial Morgan Kaufmann. 2010.
